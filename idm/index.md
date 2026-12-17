@@ -17,7 +17,9 @@ description: Overview
 * [Service to Service Auth Documentation](service-to-service-auth.md)
 * [Partner Authentication Documentation](partner-auth.md)
 * [User History Dashboard](user-history-dashboard.md)
+* [Login Issues (Support ID)](login-issues.md)
 * [Security Admin Panel](security/security-panel-documentation.md)
+* [B2B MFA (Authenticator App)](mfa/index.md): user flows, support process for a lost authenticator, security e-mails
 * [Keycloak Mapping](keycloak-mapping.md)
 * [Keycloak Token Claims](keycloak-token-claims.md)
 * [IDM Login Maintenance/Disruption Banner](idm-login-banner.md)
