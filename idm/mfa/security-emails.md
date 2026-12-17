@@ -13,7 +13,7 @@ This page is part of [B2B MFA (Authenticator App)](index.md). It lists the e-mai
 |---|---|---|---|
 | Security settings changed | The password is changed, or an authenticator is added or removed (by the installer, or by support) | The installer, in countries/brands where it is switched on (see below) | Time. IP address (only for changes made by the installer). "Was that you? Then there is nothing more to do." / "Was that not you? Your account may be at risk. Please contact partner support immediately." A button to the security settings, if one is configured for the country/brand. No passwords or codes. It cannot be unsubscribed |
 | Password reset | The installer clicks **Reset password** | The installer | A link to set a new password, valid for 2 days. With an authenticator the code is asked first |
-| "Block User" | An NSC agent blocks the account in the [Security Admin Panel](../security/security-panel-documentation.md) | The installer | A link to set a new password. With an authenticator the code is asked first. An installer without the device needs support, see [lost authenticator](support-process.md) |
+| "Block User" | A support engineer blocks the account in the [Security Admin Panel](../security/security-panel-documentation.md) | The installer | A link to set a new password. With an authenticator the code is asked first. An installer without the device needs support, see [lost authenticator](support-process.md) |
 
 ## Security settings changed
 
@@ -54,6 +54,8 @@ The button to the security settings goes to a page that depends on the country/b
 ### Protherm Czech Republic
 
 For the Czech realm the e-mail has no support phone number and no support e-mail address. It says that the installer should contact partner support immediately, and the button **Zkontrolovat bezpečnostní nastavení** ("Check security settings") opens the support contact form of the Protherm Pro website. This button is the support route for Czech installers.
+
+The button label is the same text for every country/brand (here "Check security settings"), whichever page the link opens. The link is configured per country/brand and environment, like the support phone number on the code screen.
 
 ## Password reset and "Block User" e-mails
 

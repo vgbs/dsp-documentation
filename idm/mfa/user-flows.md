@@ -25,8 +25,7 @@ This page is part of [B2B MFA (Authenticator App)](index.md). Each flow says wha
 
 **Result:** the authenticator is saved. From now on, every login asks for a code (flow 2).
 
-- **QA:** the installer is signed out on all devices and logs in again with the password and a code.
-- **Production:** the installer is not signed out. The code is asked at the next login.
+The installer is signed out on all devices and logs in again with the password and a code.
 
 **If it goes wrong:** a wrong code shows an error under the code field. The installer enters the current code from the app. **Cancel** or **Back** returns to the partner portal without saving anything.
 
@@ -82,8 +81,7 @@ The first picture shows the screen when other apps remain, the second one when i
 
 **Result:** nothing is removed until **Remove** is clicked. After the removal the installer logs in with the password only (or with the remaining apps). Setting up again is possible at any time.
 
-- **QA:** the installer is signed out on all devices after the removal.
-- **Production:** the installer is not signed out.
+The installer is signed out on all devices after the removal.
 
 ## 5. Forgot password when an authenticator is set up
 
@@ -93,7 +91,7 @@ The first picture shows the screen when other apps remain, the second one when i
 
 **Result:** **Your account has been updated.** The installer logs in with the new password and a code. The authenticator stays in place.
 
-- **QA:** all sessions end, so the installer logs in again.
+- All sessions end, so the installer logs in again.
 - Without an authenticator the reset goes straight to the new password.
 - A wrong code counts towards the block described in flow 2.
 - If the installer has lost the app, the installer cannot reset the password alone and needs support, see flow 6.
@@ -111,7 +109,7 @@ The installer has lost the phone or the app, or the phone is broken.
 
 The number shown in the picture is only an example.
 
-The link and the card are shown only for countries/brands with a configured support phone number. A second view, **No access to your login methods?**, shows the same information as a page.
+The link and the card are shown only for countries/brands with a configured support phone number. The link to the support web page in the security e-mail is configured separately, in the same way as the phone number. A second view, **No access to your login methods?**, shows the same information as a page.
 
 **Protherm Czech Republic (production):** there is no support phone number, so the installer does not see the link or the card. The installer reaches support through the support page that the [security e-mail](security-emails.md#protherm-czech-republic) links to. The e-mail is sent after a change of the password or the authenticator, not when the app is lost. An installer who never received it finds the contact form on the support page of the Protherm Pro website.
 

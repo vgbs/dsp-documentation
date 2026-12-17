@@ -67,7 +67,7 @@ Please let us know, if you want to use this feature and we will set it up for yo
 
 ## Two-factor authentication (B2B)
 
-B2B users can protect their login with an authenticator app. It is optional and switched on per country/brand. Where a user has an authenticator, the login, the password reset and the "Block User" link ask for a code, so the login screens of IDM handle this and your application needs no change for the login itself. In QA, setting up or removing an authenticator and changing the password also end all sessions of the user: refresh tokens then fail with `invalid_grant` and your application should start a new login (production does not end sessions today). The login, set up and removal flows, the availability per country/brand and the support process are described in [B2B MFA](mfa/index.md).
+B2B users can protect their login with an authenticator app. It is optional and switched on per country/brand. Where a user has an authenticator, the login, the password reset and the "Block User" link ask for a code, so the login screens of IDM handle this and your application needs no change for the login itself. Setting up or removing an authenticator and changing the password also end all sessions of the user, including a removal by support: refresh tokens then fail with `invalid_grant`, access tokens are rejected by IDM, and your application should discard its tokens and start a new login. Access tokens that your backend validates locally stay valid until they expire. The login, set up and removal flows, the availability per country/brand and the support process are described in [B2B MFA](mfa/index.md).
 
 ## User Registration (Activation)
 Self-service registration is not yet supported by the IDM. To this date, all services depend

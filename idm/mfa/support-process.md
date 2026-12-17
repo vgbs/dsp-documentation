@@ -5,7 +5,7 @@ description: B2B MFA Lost Authenticator (Support Process)
 
 [&larr; back to Overview](/idm)
 
-This page is part of [B2B MFA (Authenticator App)](index.md). It explains what an NSC Backoffice Agent does when an installer has lost the phone or the authenticator app, and what the installer receives afterwards.
+This page is part of [B2B MFA (Authenticator App)](index.md). It explains what a support engineer does when an installer has lost the phone or the authenticator app, and what the installer receives afterwards.
 
 **Applies to:** B2B installers only. Consumers (B2C) do not appear in the search of the **MFA Support** page.
 
@@ -16,22 +16,22 @@ An installer who has an authenticator cannot log in without a code. If the phone
 - sees **No access to your app?** on the code screen and is directed to Partner Support (see [flow 6](user-flows.md#6-no-access-to-your-app)), and
 - cannot finish a password reset or a "Block User" link either, because both ask for the code first.
 
-Self-service recovery does not exist and there are no recovery codes. The authenticator is removed by an NSC Backoffice Agent in the [IDM Dashboard](../user-history-dashboard.md). Afterwards the installer logs in with the password only and can set up a new authenticator.
+Self-service recovery does not exist and there are no recovery codes. The authenticator is removed by a support engineer in the [IDM Dashboard](../user-history-dashboard.md). Afterwards the installer logs in with the password only and can set up a new authenticator.
 
 ## Who can do it
 
-NSC Backoffice Agents who have been given access to the Dashboard page **MFA Support**. If the card **MFA Support** is not on your Dashboard home page, you do not have the access. Create a ticket in the [DSC service desk](https://service.dsp.vaillant-group.com) to request it.
+Support engineers who have been given access to the Dashboard page **MFA Support**. If the card **MFA Support** is not on your Dashboard home page, you do not have the access. Create a ticket in the [DSC service desk](https://service.dsp.vaillant-group.com) to request it.
 
 ## Before you remove anything
 
-Check who is calling, following the identity check of your NSC process. Removing the authenticator lowers the protection of the account, so:
+Check who is calling, following the agreed identity check for support requests. Removing the authenticator lowers the protection of the account, so:
 
 - Never remove an authenticator only because of an e-mail request. The mailbox may be the thing that is compromised.
 - Every removal is logged with your name and the reason you enter.
 
 ## The MFA Support panel
 
-The page **MFA Support** of the [IDM Dashboard](../user-history-dashboard.md) lets an NSC Backoffice Agent look up a B2B installer, **see** which MFA methods the installer has, and **remove** them. It works for all B2B countries/brands, also where MFA was switched off again later. It does not need the installer to be logged in and it never shows the secret of an authenticator.
+The page **MFA Support** of the [IDM Dashboard](../user-history-dashboard.md) lets a support engineer look up a B2B installer, **see** which MFA methods the installer has, and **remove** them. It works for all B2B countries/brands, also where MFA was switched off again later. It does not need the installer to be logged in and it never shows the secret of an authenticator.
 
 | What | How it behaves |
 |---|---|
@@ -72,12 +72,10 @@ The page **MFA Support** of the [IDM Dashboard](../user-history-dashboard.md) le
 
 ## What the installer experiences afterwards
 
-| | QA | Production |
-|---|---|---|
-| Existing sessions | The installer is signed out on all devices and apps shortly after the removal | Sessions are not ended. The installer stays logged in until the session expires or the installer logs out |
-| Next login | Password only, no code screen | Password only at the next new login |
-| Setting up again | Possible at any time in the partner portal, see [flow 1](user-flows.md#1-set-up-an-authenticator) | Same |
-| Security e-mail | Vaillant Germany and Protherm Czech Republic. No e-mail for Bulex | Protherm Czech Republic |
+- **Sessions:** the installer is signed out on all devices and apps shortly after the removal.
+- **Next login:** password only, no code screen.
+- **Setting up again:** possible at any time in the partner portal, see [flow 1](user-flows.md#1-set-up-an-authenticator).
+- **Security e-mail:** sent where it is switched on for the country/brand.
 
 About the security e-mail (see [Security e-mails](security-emails.md)):
 
