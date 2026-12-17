@@ -29,11 +29,15 @@ The Temporary User Blockage logic works as follows:
 * All current user sessions are invalidated, in other words the user is logged out from all associated IDM clients (apps),
 * An email containing a password reset link is sent out to the users inbox, so that the user can reset the password and log back in.
 
+If the password was changed but the e-mail could not be sent, the button changes to **Password blocked; reset email not sent. Retry**. Click it again to send the e-mail. The user stays blocked in the meantime. If it keeps failing, contact the IDM team.
+
 ## How does the Security Panel triggered reset password email look like?
 
 As for today, we're using a default Keycloak generated email message, which looks like this:
 
 ![Security Admin Reset Password Email Example.](/idm/security/reset-password-email.png "Reset Password Email")
+
+If the user is a B2B user with an authenticator app (see [B2B MFA](../mfa/index.md)), the link first asks for a current code from the app and only then for the new password. A user who has lost the phone cannot finish the reset and needs the [removal of the authenticator by support](../mfa/support-process.md) first.
 
 ## Get Access To The Security Admin Panel
 

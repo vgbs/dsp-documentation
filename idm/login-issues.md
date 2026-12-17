@@ -9,9 +9,7 @@ On issues with the usual login of customers you can follow the steps below to in
 
 ## Ask For The Support ID
 
-After a failed login of the customer ask for the support ID. The customer will find it on the login page at the bottom in light grey:
-
-![The support ID on the login page.](/support-id.jpg "Support ID")
+After a failed login of the customer ask for the support ID. The customer will find it on the login page at the bottom in light grey, in the form "Support ID: ...".
 
 If your customer already left the login page after the failed try, please ask him for trying to login again and sending you the support ID, if it failed again.
 

@@ -56,3 +56,5 @@ In both cases the user will get the activation e-mail after.
 ## User Support
 
 As the identity management is a complex system also many different types of errors can occur. Most of them are problems with the login, the activation or the password reset. For those cases you can directly look up the e-mail address or a Salesforce ID in our customer history log. For access please create an issue in [DSC service desk](https://service.dsp.vaillant-group.com).
+
+For installers who use an authenticator app (B2B MFA) see [B2B MFA](mfa/index.md): how the flows work, where MFA is available, how a country/brand gets it, and the [support process for a lost authenticator](mfa/support-process.md).
