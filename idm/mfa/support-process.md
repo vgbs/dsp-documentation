@@ -67,6 +67,7 @@ The page **MFA Support** of the [IDM Dashboard](../user-history-dashboard.md) le
 **Good to know**
 
 - Only authenticators (and other MFA methods) can be removed, never the password.
+- Where a maximum number of authenticator apps is set, a removal gives the installer room for a new app again. If an installer says "I cannot add another app", check the number of apps in the list first: the installer may have reached the limit and needs to remove an old app until they are under the limit.
 - Possible messages: **You do not have permission to remove MFA methods**; **The user or the MFA method does not exist any more. Refresh the methods.** (click **Refresh methods**); **A reason is required**; **Could not remove the MFA method** (try again, then contact the IDM team); **The MFA methods could not be loaded. Use "Refresh methods" to try again.**
 - Every attempt is saved in the Dashboard's [User History](../user-history-dashboard.md). Search the e-mail address and look for the events **Support removal of MFA method requested** (shown as a warning) and **MFA method removed by support** (shown as a warning). They show your name and the reason. A failed removal is logged as **Support removal of MFA method failed** (shown as an error).
 

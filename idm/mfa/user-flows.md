@@ -55,6 +55,8 @@ Users without an authenticator never see this screen. They log in with the passw
 
 An installer can set up more than one app, for example a new phone while keeping the old one. Each app is set up the same way as in flow 1.
 
+**Maximum number of apps:** the number of apps per installer can be limited per country/brand. Where a limit is set, the installer who has reached it cannot set up another app, and the partner portal should not offer the setup. The installer removes an app that is no longer used (flow 4) and can then set up a new one. An installer who already has more apps than the limit keeps all of them, can log in with each and can remove them, but cannot add another.
+
 At login each app is shown as a card with the name given at the setup. Apps without a name are shown as **Authenticator Application**.
 
 1. The installer chooses the card of the app being used. The app used last is preselected.
